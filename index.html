@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio Alim Afandi — Lulusan S1 Teknik Informatika Universitas Perwira Purbalingga. Web Developer & IT Enthusiast."
+    />
+    <meta name="author" content="Alim Afandi" />
+    <meta
+      property="og:title"
+      content="Alim Afandi — Web Developer & IT Enthusiast"
+    />
+    <meta
+      property="og:description"
+      content="Portfolio Alim Afandi, lulusan S1 Teknik Informatika. Fokus pada Web Development, IT Support, dan System Administration."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0E0E10" />
+    <title>Alim Afandi — Web Developer & IT Enthusiast</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <!-- ===== HEADER / NAV ===== -->
+    <header class="site-header" id="siteHeader">
+      <div class="container nav-wrap">
+        <a href="#home" class="brand">Alim Afandi</a>
+
+        <nav class="nav-desktop" aria-label="Primary">
+          <a href="#about" class="nav-link" data-nav>About</a>
+          <a href="#skills" class="nav-link" data-nav>Skills</a>
+          <a href="#projects" class="nav-link" data-nav>Projects</a>
+          <a href="#experience" class="nav-link" data-nav>Experience</a>
+          <a href="#contact" class="nav-link" data-nav>Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            class="icon-btn"
+            id="themeToggle"
+            aria-label="Toggle color theme"
+            title="Toggle theme"
+          >
+            <svg
+              class="i-sun"
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"
+              />
+            </svg>
+            <svg
+              class="i-moon"
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+          <button
+            class="icon-btn mobile-only"
+            id="menuToggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            >
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu" hidden>
+        <a href="#about" class="mobile-link" data-nav>About</a>
+        <a href="#skills" class="mobile-link" data-nav>Skills</a>
+        <a href="#projects" class="mobile-link" data-nav>Projects</a>
+        <a href="#experience" class="mobile-link" data-nav>Experience</a>
+        <a href="#contact" class="mobile-link" data-nav>Contact</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ===== HERO ===== -->
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-text reveal">
+            <p class="eyebrow" id="profileLocation">
+              Purbalingga, Jawa Tengah, Indonesia
+            </p>
+            <h1 class="hero-name font-serif" id="profileName">Alim Afandi</h1>
+            <p class="hero-headline" id="profileHeadline">
+              Informatics Engineering Graduate | Web Developer &amp; IT
+              Enthusiast
+            </p>
+            <p class="hero-desc" id="profileSummary">
+              Lulusan S1 Teknik Informatika Universitas Perwira Purbalingga
+              dengan ketertarikan pada pengembangan aplikasi web, teknologi
+              informasi, dan jaringan komputer. Berpengalaman membangun aplikasi
+              dengan Laravel, Vue.js, dan MySQL.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                View Projects
+                <svg
+                  viewBox="0 0 24 24"
+                  width="16"
+                  height="16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                >
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </a>
+              <a
+                href="assets/documents/cv-alim-afandi.pdf"
+                download
+                class="btn btn-ghost"
+                id="cvDownload"
+              >
+                Download CV
+                <svg
+                  viewBox="0 0 24 24"
+                  width="16"
+                  height="16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                >
+                  <path d="M12 3v12M7 10l5 5 5-5M5 21h14" />
+                </svg>
+              </a>
+            </div>
+
+            <ul class="socials" id="socialsList" aria-label="Social links"></ul>
+          </div>
+
+          <div class="hero-photo reveal">
+            <div class="photo-frame">
+              <img
+                src="assets/images/profile.jpg"
+                alt="Foto profil Alim Afandi"
+                width="640"
+                height="800"
+                loading="eager"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== ABOUT ===== -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-index">01</span>
+            <h2 class="section-title">About</h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-body reveal">
+              <p>
+                Saya lulusan S1 Teknik Informatika dari Universitas Perwira
+                Purbalingga dengan minat besar pada pengembangan aplikasi web,
+                teknologi informasi, dan jaringan komputer.
+              </p>
+              <p>
+                Selama kuliah, saya mengembangkan aplikasi berbasis web
+                menggunakan <strong>Laravel</strong>, <strong>Vue.js</strong>,
+                dan <strong>MySQL</strong>, mengelola proyek akademik, melakukan
+                pengujian aplikasi, serta mempelajari teknologi
+                <em>cloud computing</em> melalui program AWS re/Start.
+              </p>
+              <p>
+                Saya senang mempelajari teknologi baru dan menyelesaikan
+                permasalahan nyata melalui perangkat lunak. Saat ini saya
+                membuka kesempatan untuk posisi
+                <strong>Junior Web Developer</strong>,
+                <strong>Frontend/Backend Developer</strong>, maupun
+                <strong>IT Support / Junior System Administrator</strong>.
+              </p>
+            </div>
+            <aside class="about-meta reveal">
+              <dl>
+                <dt>Nama</dt>
+                <dd>Alim Afandi</dd>
+                <dt>Lokasi</dt>
+                <dd>Purbalingga, Jawa Tengah</dd>
+                <dt>Fokus</dt>
+                <dd>Web Dev · IT Support</dd>
+                <dt>Status</dt>
+                <dd><span class="dot"></span>Open to work</dd>
+              </dl>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SKILLS ===== -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-index">02</span>
+            <h2 class="section-title">Skills</h2>
+          </div>
+          <div class="skills-grid" id="skillsGrid"></div>
+        </div>
+      </section>
+
+      <!-- ===== PROJECTS ===== -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-index">03</span>
+            <h2 class="section-title">Selected Projects</h2>
+          </div>
+
+          <div
+            class="filters reveal"
+            id="projectFilters"
+            role="tablist"
+            aria-label="Project filters"
+          ></div>
+          <div class="projects-grid" id="projectsGrid"></div>
+        </div>
+      </section>
+
+      <!-- ===== EXPERIENCE ===== -->
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-index">04</span>
+            <h2 class="section-title">Experience &amp; Activities</h2>
+          </div>
+          <ol class="timeline" id="timeline"></ol>
+        </div>
+      </section>
+
+      <!-- ===== EDUCATION & CERTIFICATIONS ===== -->
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-index">05</span>
+            <h2 class="section-title">Education &amp; Certifications</h2>
+          </div>
+          <div class="edu-grid">
+            <div class="edu-col reveal" id="eduCol"></div>
+            <div class="edu-col reveal" id="certCol"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT ===== -->
+      <section class="section section-contact" id="contact">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-index">06</span>
+            <h2 class="section-title">Contact</h2>
+          </div>
+          <div class="contact-wrap reveal">
+            <p class="contact-lead">
+              Punya proyek, peluang kerja, atau ingin berdiskusi? Silakan
+              hubungi saya melalui salah satu kanal berikut.
+            </p>
+            <div class="contact-grid" id="contactGrid"></div>
+            <p class="contact-note">
+              Semua tautan di atas mengarah ke kanal resmi yang akan saya
+              perbarui secara berkala.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>
+          © <span id="year"></span> Alim Afandi.
+        </p>
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+          <svg
+            viewBox="0 0 24 24"
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <path d="M12 19V5M5 12l7-7 7 7" />
+          </svg>
+          Back to top
+        </button>
+      </div>
+    </footer>
+
+    <!-- ===== PROJECT MODAL ===== -->
+    <div
+      class="modal"
+      id="projectModal"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-panel" role="document">
+        <button class="modal-close" data-close aria-label="Close">
+          <svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="modal-body" id="modalBody"></div>
+      </div>
+    </div>
+
+    <script src="assets/js/projects.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
